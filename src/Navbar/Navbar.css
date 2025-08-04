@@ -1,0 +1,77 @@
+.navbar {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    z-index: 1;
+    color: darkblue;
+    box-shadow: 1px 3px 2px black;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo p {
+    font-size: 30px;
+    font-weight: 600;
+    color: darkblue;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    font-size: 24px;
+    list-style: none;
+    color: darkblue;
+    font-weight: 500;
+}
+
+.nav-links hr {
+    width: 100%;
+    height: 3px;
+    background-color: rgb(176, 2, 92);
+    border-radius: 10px;
+    border: none;
+    margin-top: 4px;
+}
+
+.nav-cart-icon {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-cart-icon button {
+    width: 140px;
+    height: 47px;
+    border-radius: 50px;
+    outline: none;
+    border: 2px solid gray;
+    background-color: white;
+    color: purple;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.nav-cart-icon button:active {
+    background-color: #fcfafa;
+}
+
+.nav-cart-count {
+    height: 20px;
+    width: 20px;
+    background-color: red;
+    color: white;
+    border-radius: 30px;
+    margin-left: -59px;
+    margin-top: -30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
